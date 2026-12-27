@@ -1,0 +1,9 @@
+at,actor,kind,summary,key,from,to,reason
+2026-12-27T14:10:56.448868,Jaime Ortiz,spec_change,Added a project note for ASTM C39,lab_note.astm_c39,,Client requires 7-day breaks on every set. Report to Priya Chen the same day.,
+2026-12-27T14:10:56.448868,Jaime Ortiz,spec_change,"Raised specified compressive strength from 3,000 to 4,000 psi",concrete.specified_strength,3000,4000,"Revised structural drawings, S-201 rev 3"
+2026-12-27T12:50:56.448868,Rosa Kim,field_report,"Submitted field report FR-0412, footing pour at grid line C",,,,
+2026-12-26T13:10:56.448868,Tuan Nguyen,lab,Checked cylinder set 15 into the lab,,,,
+2026-12-24T12:10:56.448868,System,work_order,"Work order WO-1187 scheduled, slab on grade",,,,
+2026-12-20T16:10:56.448868,Anna Wu,spec_change,Limited allowed mix designs from 12 to 4,concrete.allowed_mix_designs,"[""LC-3000"", ""LC-3000-AE"", ""LC-3500"", ""LC-4000"", ""LC-4000-AE"", ""LC-4000-HR"", ""LC-4500"", ""LC-4500-AE"", ""LC-5000"", ""GR-3000"", ""GR-4000"", ""MT-2500""]","[""LC-4000-AE"", ""LC-4000-HR"", ""LC-4500-AE"", ""GR-3000""]",Approved submittal 03 30 00-02
+2026-12-15T16:10:56.448868,Jaime Ortiz,spec_change,Set moisture tolerance per soil classification,density.moisture_tolerance,"{""default"": 2.0}","{""CL"": 2.0, ""SM"": 3.0}",
+2026-12-08T16:10:56.448868,System,project_created,Project created from Deltek Vision with company defaults,,,,
