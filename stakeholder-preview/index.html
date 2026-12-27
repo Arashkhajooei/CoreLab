@@ -10,7 +10,7 @@
         try {
           var theme = localStorage.getItem("corelab-theme");
           if (theme !== "dark" && theme !== "light") {
-            theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+            theme = "light";
           }
           document.documentElement.dataset.theme = theme;
         } catch (e) {
@@ -18,14 +18,11 @@
         }
       })();
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
-    />
-    <script type="module" crossorigin src="/CoreLab/assets/index-Chh2GFIc.js"></script>
-    <link rel="stylesheet" crossorigin href="/CoreLab/assets/index-D3T1f-hG.css">
+    <link rel="icon" href="/CoreLab/mark.svg" />
+    <script type="module" crossorigin src="/CoreLab/assets/index-DRVwkTRn.js"></script>
+    <link rel="modulepreload" crossorigin href="/CoreLab/assets/vendor-LNCSAqR9.js">
+    <link rel="stylesheet" crossorigin href="/CoreLab/assets/vendor-D7wwaMFA.css">
+    <link rel="stylesheet" crossorigin href="/CoreLab/assets/index-xZ2g_S1-.css">
   </head>
   <body>
     <div id="root"></div>
